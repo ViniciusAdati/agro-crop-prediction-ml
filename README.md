@@ -27,6 +27,14 @@ Python · Jupyter Notebook · pandas · matplotlib · seaborn · scikit-learn
 2. **Perfil ideal de solo e clima**: compara a média geral da base com a média de cada cultura (por exemplo, o café pede o dobro de nitrogênio da média, e o arroz, muito mais chuva).
 3. **Modelagem preditiva**: divisão 80/20, padronização com `StandardScaler` e cinco classificadores.
 
+## Gráficos
+
+| Temperatura × chuva por cultura | Nitrogênio por cultura |
+|:---:|:---:|
+| ![Temperatura vs precipitação](docs/temperatura-chuva.png) | ![Nitrogênio por cultura](docs/nitrogenio.png) |
+| **Matriz de correlação** | **Distribuição do pH** |
+| ![Matriz de correlação](docs/correlacao.png) | ![Distribuição do pH](docs/ph.png) |
+
 ## Resultados
 
 | Modelo | Acurácia no teste |
